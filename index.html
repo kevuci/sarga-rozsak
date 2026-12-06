@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sárga rózsák</title>
+  <meta name="description" content="Interaktív ASCII sárga rózsacsokor fekete háttéren: a karakterek a kurzor alatt szétrebbennek, aztán újra összeállnak.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Ctext x='32' y='45' font-family='monospace' font-size='42' font-weight='700' text-anchor='middle' fill='%23ffcc33'%3E@%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stage" aria-label="ASCII sárga rózsacsokor, amely a kurzor alatt szétrebben"></canvas>
+  <canvas id="glow" aria-hidden="true"></canvas>
+
+  <div class="fx fx-warm" aria-hidden="true"></div>
+  <div class="fx fx-vignette" aria-hidden="true"></div>
+  <div class="fx fx-scan" aria-hidden="true"></div>
+
+  <header class="mark">
+    <h1>sárga rózsák</h1>
+    <p>ascii&nbsp;·&nbsp;csokor</p>
+  </header>
+
+  <p class="hint" id="hint">
+    <span class="hint-desktop">vezesd át a kurzort a rózsákon · kattints</span>
+    <span class="hint-touch">húzd végig az ujjad · koppints</span>
+  </p>
+
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <noscript><p class="noscript">A rózsákhoz JavaScript kell.</p></noscript>
+  <script src="main.js" defer></script>
+</body>
+</html>
